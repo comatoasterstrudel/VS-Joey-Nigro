@@ -1,0 +1,24 @@
+{
+	"songs": [
+		["Cartoons", "joey", [255, 41, 52]],
+		["Accusation", "joey", [255, 41, 52]],
+		["Explicit Hatred", "joey", [255, 41, 52]]
+	],
+
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"weekBackground": "joey",
+
+	"storyName": "I'm not a pedophile. I'm a brave hero, and a chef.",
+	"weekBefore": "tutorial",
+	"weekName": "joey",
+	"startUnlocked": true,
+
+	"hideStoryMode": false,
+	"hideFreeplay": false,
+	"sections": ["All", "Joey"],
+	"difficulties": "Normal, Afro Nerd"
+}

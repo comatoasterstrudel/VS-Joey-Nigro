@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Joey angry sprites.png">
+	<!-- Created with Adobe Animate version 23.0.2.103 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Joey Idle 0000" x="0" y="0" width="404" height="411" frameX="0" frameY="-19" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey Idle 0001" x="0" y="0" width="404" height="411" frameX="0" frameY="-19" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey Idle 0002" x="404" y="0" width="403" height="418" frameX="-3" frameY="-13" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey Idle 0003" x="404" y="0" width="403" height="418" frameX="-3" frameY="-13" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey Idle 0004" x="807" y="0" width="389" height="424" frameX="-19" frameY="-7" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey Idle 0005" x="807" y="0" width="389" height="424" frameX="-19" frameY="-7" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey Idle 0006" x="1196" y="0" width="386" height="429" frameX="-22" frameY="-2" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey Idle 0007" x="1196" y="0" width="386" height="429" frameX="-22" frameY="-2" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey Idle 0008" x="1582" y="0" width="386" height="431" frameX="-22" frameY="0" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey Idle 0009" x="1582" y="0" width="386" height="431" frameX="-22" frameY="0" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey Idle 0010" x="1582" y="0" width="386" height="431" frameX="-22" frameY="0" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey Idle 0011" x="1582" y="0" width="386" height="431" frameX="-22" frameY="0" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey Idle 0012" x="1582" y="0" width="386" height="431" frameX="-22" frameY="0" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey Idle 0013" x="1582" y="0" width="386" height="431" frameX="-22" frameY="0" frameWidth="408" frameHeight="431"/>
+	<SubTexture name="Joey down0000" x="1968" y="0" width="418" height="410" frameX="0" frameY="-6" frameWidth="419" frameHeight="416"/>
+	<SubTexture name="Joey down0001" x="1968" y="0" width="418" height="410" frameX="0" frameY="-6" frameWidth="419" frameHeight="416"/>
+	<SubTexture name="Joey down0002" x="2386" y="0" width="412" height="416" frameX="-7" frameY="0" frameWidth="419" frameHeight="416"/>
+	<SubTexture name="Joey down0003" x="2386" y="0" width="412" height="416" frameX="-7" frameY="0" frameWidth="419" frameHeight="416"/>
+	<SubTexture name="Joey down0004" x="2386" y="0" width="412" height="416" frameX="-7" frameY="0" frameWidth="419" frameHeight="416"/>
+	<SubTexture name="Joey down0005" x="2386" y="0" width="412" height="416" frameX="-7" frameY="0" frameWidth="419" frameHeight="416"/>
+	<SubTexture name="Joey left0000" x="2798" y="0" width="393" height="431" frameX="0" frameY="0" frameWidth="398" frameHeight="433"/>
+	<SubTexture name="Joey left0001" x="2798" y="0" width="393" height="431" frameX="0" frameY="0" frameWidth="398" frameHeight="433"/>
+	<SubTexture name="Joey left0002" x="3191" y="0" width="388" height="433" frameX="-10" frameY="0" frameWidth="398" frameHeight="433"/>
+	<SubTexture name="Joey left0003" x="3191" y="0" width="388" height="433" frameX="-10" frameY="0" frameWidth="398" frameHeight="433"/>
+	<SubTexture name="Joey left0004" x="3191" y="0" width="388" height="433" frameX="-10" frameY="0" frameWidth="398" frameHeight="433"/>
+	<SubTexture name="Joey left0005" x="3191" y="0" width="388" height="433" frameX="-10" frameY="0" frameWidth="398" frameHeight="433"/>
+	<SubTexture name="Joey orange soda0000" x="3579" y="0" width="455" height="438" frameX="0" frameY="0" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey orange soda0001" x="3579" y="0" width="455" height="438" frameX="0" frameY="0" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey orange soda0002" x="0" y="438" width="461" height="416" frameX="0" frameY="-22" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey orange soda0003" x="0" y="438" width="461" height="416" frameX="0" frameY="-22" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey orange soda0004" x="461" y="438" width="458" height="421" frameX="-3" frameY="-17" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey orange soda0005" x="461" y="438" width="458" height="421" frameX="-3" frameY="-17" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey orange soda0006" x="461" y="438" width="458" height="421" frameX="-3" frameY="-17" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey orange soda0007" x="461" y="438" width="458" height="421" frameX="-3" frameY="-17" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey orange soda0008" x="461" y="438" width="458" height="421" frameX="-3" frameY="-17" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey orange soda0009" x="461" y="438" width="458" height="421" frameX="-3" frameY="-17" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey orange soda0010" x="461" y="438" width="458" height="421" frameX="-3" frameY="-17" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey orange soda0011" x="461" y="438" width="458" height="421" frameX="-3" frameY="-17" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey orange soda0012" x="919" y="438" width="441" height="422" frameX="-20" frameY="-16" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey orange soda0013" x="919" y="438" width="441" height="422" frameX="-20" frameY="-16" frameWidth="461" frameHeight="438"/>
+	<SubTexture name="Joey right0000" x="1360" y="438" width="443" height="435"/>
+	<SubTexture name="Joey right0001" x="1360" y="438" width="443" height="435"/>
+	<SubTexture name="Joey right0002" x="1803" y="438" width="430" height="433" frameX="-5" frameY="0" frameWidth="443" frameHeight="435"/>
+	<SubTexture name="Joey right0003" x="1803" y="438" width="430" height="433" frameX="-5" frameY="0" frameWidth="443" frameHeight="435"/>
+	<SubTexture name="Joey right0004" x="1803" y="438" width="430" height="433" frameX="-5" frameY="0" frameWidth="443" frameHeight="435"/>
+	<SubTexture name="Joey right0005" x="1803" y="438" width="430" height="433" frameX="-5" frameY="0" frameWidth="443" frameHeight="435"/>
+	<SubTexture name="Joey up0000" x="2233" y="438" width="454" height="462"/>
+	<SubTexture name="Joey up0001" x="2233" y="438" width="454" height="462"/>
+	<SubTexture name="Joey up0002" x="2687" y="438" width="446" height="450" frameX="-6" frameY="-12" frameWidth="454" frameHeight="462"/>
+	<SubTexture name="Joey up0003" x="2687" y="438" width="446" height="450" frameX="-6" frameY="-12" frameWidth="454" frameHeight="462"/>
+	<SubTexture name="Joey up0004" x="2687" y="438" width="446" height="450" frameX="-6" frameY="-12" frameWidth="454" frameHeight="462"/>
+	<SubTexture name="Joey up0005" x="2687" y="438" width="446" height="450" frameX="-6" frameY="-12" frameWidth="454" frameHeight="462"/>
+	<SubTexture name="orange soda drinking0000" x="3133" y="438" width="345" height="454" frameX="0" frameY="0" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0001" x="3133" y="438" width="345" height="454" frameX="0" frameY="0" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0002" x="3478" y="438" width="337" height="436" frameX="-13" frameY="-17" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0003" x="3478" y="438" width="337" height="436" frameX="-13" frameY="-17" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0004" x="0" y="900" width="337" height="440" frameX="-12" frameY="-13" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0005" x="0" y="900" width="337" height="440" frameX="-12" frameY="-13" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0006" x="0" y="900" width="337" height="440" frameX="-12" frameY="-13" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0007" x="0" y="900" width="337" height="440" frameX="-12" frameY="-13" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0008" x="3133" y="438" width="345" height="454" frameX="0" frameY="0" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0009" x="3133" y="438" width="345" height="454" frameX="0" frameY="0" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0010" x="3478" y="438" width="337" height="436" frameX="-13" frameY="-17" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0011" x="3478" y="438" width="337" height="436" frameX="-13" frameY="-17" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0012" x="0" y="900" width="337" height="440" frameX="-12" frameY="-13" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0013" x="0" y="900" width="337" height="440" frameX="-12" frameY="-13" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0014" x="0" y="900" width="337" height="440" frameX="-12" frameY="-13" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0015" x="0" y="900" width="337" height="440" frameX="-12" frameY="-13" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0016" x="3133" y="438" width="345" height="454" frameX="0" frameY="0" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0017" x="3133" y="438" width="345" height="454" frameX="0" frameY="0" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0018" x="3478" y="438" width="337" height="436" frameX="-13" frameY="-17" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0019" x="3478" y="438" width="337" height="436" frameX="-13" frameY="-17" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0020" x="0" y="900" width="337" height="440" frameX="-12" frameY="-13" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0021" x="0" y="900" width="337" height="440" frameX="-12" frameY="-13" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0022" x="0" y="900" width="337" height="440" frameX="-12" frameY="-13" frameWidth="350" frameHeight="454"/>
+	<SubTexture name="orange soda drinking0023" x="0" y="900" width="337" height="440" frameX="-12" frameY="-13" frameWidth="350" frameHeight="454"/>
+</TextureAtlas>

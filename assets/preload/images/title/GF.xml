@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="GF.png">
+	<!-- Created with Adobe Animate version 21.0.1.37179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Girlfriend Dance0000" x="0" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0001" x="0" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0002" x="1050" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0003" x="1050" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0004" x="2100" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0005" x="2100" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0006" x="3150" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0007" x="4200" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0008" x="4200" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0009" x="4200" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0010" x="5250" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0011" x="5250" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0012" x="5250" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0013" x="6300" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0014" x="6300" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0015" x="0" y="1050" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0016" x="0" y="1050" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0017" x="1050" y="1050" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0018" x="1050" y="1050" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0019" x="2100" y="1050" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0020" x="2100" y="1050" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0021" x="1050" y="1050" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0022" x="5250" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0023" x="5250" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0024" x="5250" y="0" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0025" x="3150" y="1050" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0026" x="3150" y="1050" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0027" x="3150" y="1050" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0028" x="3150" y="1050" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Dance0029" x="3150" y="1050" width="1050" height="1050"/>
+	<SubTexture name="Girlfriend Sad0000" x="4200" y="1050" width="1050" height="1050"/>
+</TextureAtlas>

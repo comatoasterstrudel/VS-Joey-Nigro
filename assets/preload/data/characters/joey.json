@@ -1,0 +1,168 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				0
+			],
+			"loop_point": 0,
+			"anim": "idle",
+			"fps": 24,
+			"name": "Joey Idle 0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"loop_point": 0,
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Joey left0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-19
+			],
+			"loop_point": 0,
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Joey down0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				54,
+				31
+			],
+			"loop_point": 0,
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Joey up0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				0
+			],
+			"loop_point": 0,
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Joey right0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				6,
+				6
+			],
+			"loop_point": 0,
+			"anim": "prune juice",
+			"fps": 24,
+			"name": "Joey prune juice0",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-62,
+				23
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "orange soda 2",
+			"loop": false,
+			"name": "orange soda drinking0",
+			"loop_point": 0
+		},
+		{
+			"offsets": [
+				51,
+				9
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "orange soda",
+			"loop": false,
+			"name": "Joey orange soda0",
+			"loop_point": 0
+		}
+	],
+	"sarvente_floating": false,
+	"no_antialiasing": false,
+	"death_props": {
+		"loopSfx": "gameOver",
+		"character": "bf-dead",
+		"endSfx": "gameOverEnd",
+		"bpm": 100,
+		"startSfx": "fnf_loss_sfx"
+	},
+	"image": "characters/joey/Joey_sprites_",
+	"position": [
+		0,
+		315
+	],
+	"icon_props": {
+		"offsets": [
+			-4,
+			-9
+		],
+		"antialiasing": true,
+		"name": "joey"
+	},
+	"trail_data": {
+		"enabled": false,
+		"diff": 0,
+		"length": 4,
+		"alpha": 1,
+		"delay": 24
+	},
+	"float_speed": 1,
+	"health_drain": false,
+	"selector_offsets": [
+		0,
+		0
+	],
+	"shake_screen": false,
+	"orbit": false,
+	"player": false,
+	"drain_floor": 0.1,
+	"healthbar_count": 1,
+	"flip_x": false,
+	"healthbar_colors": [
+		{
+			"blue": 52,
+			"green": 41,
+			"red": 255
+		},
+		{
+			"blue": 32,
+			"green": 21,
+			"red": 235
+		},
+		{
+			"blue": 12,
+			"green": 1,
+			"red": 215
+		}
+	],
+	"drain_amount": 0.01,
+	"camera_position": [
+		20,
+		30
+	],
+	"float_magnitude": 0,
+	"sing_duration": 4.8,
+	"scare_bf": false,
+	"scare_gf": false,
+	"scale": 1
+}

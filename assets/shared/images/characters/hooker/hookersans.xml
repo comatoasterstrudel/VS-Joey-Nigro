@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="hookersans.png">
+<SubTexture name="hookersans idle0000" x="0" y="0" width="597" height="100" frameX="0" frameY="0" frameWidth="597" frameHeight="100" />
+<SubTexture name="hookersans left0000" x="0" y="100" width="597" height="100" frameX="0" frameY="0" frameWidth="597" frameHeight="100" />
+<SubTexture name="hookersans right0000" x="0" y="200" width="597" height="100" frameX="0" frameY="0" frameWidth="597" frameHeight="100" />
+<SubTexture name="hookersans down0000" x="0" y="300" width="597" height="100" frameX="0" frameY="0" frameWidth="597" frameHeight="100" />
+<SubTexture name="hookersans up0000" x="0" y="400" width="597" height="100" frameX="0" frameY="0" frameWidth="597" frameHeight="100" />
+</TextureAtlas>

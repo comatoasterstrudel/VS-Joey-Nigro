@@ -1,0 +1,10 @@
+{
+	"directory": "joey",
+	"defaultZoom": 0.9,
+	"isPixelStage": false,
+
+	"boyfriend": [770, 70],
+	"girlfriend": [400, 100],
+	"opponent": [100, 100],
+	"p4": [0, 0]
+}

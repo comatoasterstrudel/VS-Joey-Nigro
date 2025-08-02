@@ -1,0 +1,70 @@
+{
+	"song": {
+		"events": [
+			[
+				300,
+				[
+					[
+						"Add Subtitle",
+						"Finally...",
+						"0xFF0000FF, 25"
+					]
+				]
+			],
+			[
+				2175,
+				[
+					[
+						"Add Subtitle",
+						"Because...",
+						"0xFFFEC8F0, 14"
+					]
+				]
+			],
+			[
+				3225,
+				[
+					[
+						"Add Subtitle",
+						"you are a hooker!",
+						"0xFFFEC8F0, 20"
+					]
+				]
+			],
+			[
+				62325,
+				[
+					[
+						"Add Subtitle",
+						"Because...",
+						"0xFFFEC8F0, 14"
+					]
+				]
+			],
+			[
+				63375,
+				[
+					[
+						"Add Subtitle",
+						"you are a hooker!",
+						"0xFFFEC8F0, 20"
+					]
+				]
+			],
+			[
+				65400,
+				[
+					[
+						"Add Subtitle",
+						"Finally...",
+						"0xFF0000FF, 25"
+					]
+				]
+			]
+		],
+		"notes": [],
+		"options": null,
+		"header": null,
+		"assets": null
+	}
+}
